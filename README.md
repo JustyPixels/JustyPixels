@@ -4,7 +4,7 @@
 
 <h1>Hey, I'm JustPixels ⚡</h1>
 
-<p><b>Developer from Brazil 🇧🇷 turning coffee into commits and ideas into self-hosted software.</b></p>
+<p><b>Developer from Brazil 🇧🇷 building self-hosted software and offline-first tools.</b></p>
 
 <a href="https://github.com/JustyPixels"><img src="https://img.shields.io/badge/Follow-@JustyPixels-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 <a href="https://github.com/JustyPixels?tab=repositories"><img src="https://img.shields.io/badge/Repositories-All%20projects-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
@@ -17,26 +17,17 @@
 
 ## 👋 About me
 
-I'm **JustPixels** ([@JustyPixels](https://github.com/JustyPixels)) — a developer from **Brazil** who turns ideas into real, working software (and occasionally into 3 a.m. bug hunts).
-
-Most of what I build is **self-hosted and offline-first**: apps that keep working without the cloud, run on your own machine and keep your data yours. I build the tools I wish existed, use them until they break, and then fix them.
-
-- 💬 **Communication** — a self-hosted voice/video/screen-share client and its Rust backend
-- 🎨 **Creative tools** — a 2D puppet animation studio, a retro music hub and a gallery/archiver
-- 🧰 **Utilities** — mic noise suppression, chat archiving and more
+I'm **JustPixels** ([@JustyPixels](https://github.com/JustyPixels)), a developer from **Brazil**. I build self-hosted, offline-first software: apps that keep working without the cloud and keep your files on your machine. Most days I'm making the tool I wanted and couldn't find, then using it until something breaks and fixing that too.
 
 I speak fluent Rust, TypeScript and "it worked on my machine".
 
 ## 🤖 AI transparency
 
-**Yes, I use a LOT of AI.** You deserve to know what you're actually downloading, so here it is, no fine print:
+I use a lot of AI, and I'd rather you hear that from me than guess it later.
 
-- 🧑‍🤝‍🧑 **How I work:** most of my code is written as a duo — me + an AI assistant. It types fast; I bring the taste, the architecture and the bug reports.
-- 🐛 **Bugs:** 100% human-supervised. The AI suggests, I ship, break, debug and fix.
-- 📖 **Verify it yourself:** everything I publish is public on GitHub. Don't take my word (or the AI's) for it: read the code.
-- 🏆 **Credit where it's due:** the AI gets no credit, no blame and definitely no share of the Ko-fi.
+Most of my code is written in pairs: me and an AI assistant. It types faster than I do; I decide what gets built, what ships and what gets deleted. Whatever goes out under my name is my responsibility, bugs included. The AI gets no credit and no share of the Ko-fi; the blame is all mine.
 
-If AI-assisted software isn't your thing, that's fair. But now you know before you `git clone`.
+Every repo I publish is public, so you don't have to trust either of us. Open the code and see for yourself.
 
 ## 🛠️ Tech I work with
 
@@ -57,7 +48,7 @@ If AI-assisted software isn't your thing, that's fair. But now you know before y
 
 ## 🚀 Projects
 
-*Nine projects, zero regrets. Every button opens the repo — judge the code freely.*
+*Nine projects, zero regrets. Every button opens the repo.*
 
 ### 💬 Communication
 
@@ -68,7 +59,7 @@ Self-hosted-first desktop communication client: voice chat, screen sharing and c
 
 <a href="https://github.com/JustyPixels/Vox-Server"><img src="https://img.shields.io/badge/Vox--Server-Rust%20backend-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Vox-Server" /></a>
 
-The modular Rust backend that powers Vox — **Axum, PostgreSQL 17, LiveKit SFU and Coturn** for a fully self-hosted communication stack.
+The modular Rust backend that powers Vox: **Axum, PostgreSQL 17, LiveKit SFU and Coturn**, for a fully self-hosted communication stack.
 
 ### 🎨 Creative & media
 
@@ -95,7 +86,7 @@ Offline, configurable Windows microphone noise suppression using **RNNoise and D
 
 <a href="https://github.com/JustyPixels/LumoArchiver"><img src="https://img.shields.io/badge/LumoArchiver-Archive%20Lumo%20chats-EA580C?style=for-the-badge&logo=firefox&logoColor=white" alt="LumoArchiver" /></a>
 
-Browser extension for Firefox and Chrome based browsers that archives Lumo chats on the free tier. Because your chats shouldn't vanish when the tab does.
+Browser extension for Firefox and Chrome that archives Lumo chats on the free tier, so closing the tab doesn't delete the history.
 
 <a href="https://github.com/JustyPixels/BBTK-TheAudition"><img src="https://img.shields.io/badge/BBTK--TheAudition-Beat%20Banger%20toolkit-D946EF?style=for-the-badge&logo=html5&logoColor=white" alt="BBTK-TheAudition" /></a>
 
@@ -120,7 +111,7 @@ My GitHub Pages corner of the internet: home of **Fio Motion** and its crawler d
 
 ## ☕ Support my work
 
-Everything I build is free and public on GitHub. If one of my projects helped you, you can buy me a coffee (the human drinks it, the AI doesn't):
+Everything I publish is free and public. If one of my projects saved you some time, you can buy me a coffee:
 
 <div align="center">
 
