@@ -96,7 +96,7 @@ My GitHub Pages corner of the internet: home of **Fio Motion** and its crawler d
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JustyPixels&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=JustyPixels&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" height="170" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JustyPixels&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" height="170" />
 
 <img src="https://streak-stats.demolab.com/?user=JustyPixels&theme=tokyonight&hide_border=true" alt="GitHub streak" />
