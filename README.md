@@ -4,7 +4,7 @@
 
 <h1>Hey, I'm JustPixels ⚡</h1>
 
-<p><b>Developer from Brazil 🇧🇷 building self-hosted, offline-first software and creative tools.</b></p>
+<p><b>Developer from Brazil 🇧🇷 turning coffee into commits and ideas into self-hosted software.</b></p>
 
 <a href="https://github.com/JustyPixels"><img src="https://img.shields.io/badge/Follow-@JustyPixels-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 <a href="https://github.com/JustyPixels?tab=repositories"><img src="https://img.shields.io/badge/Repositories-All%20projects-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
@@ -17,13 +17,26 @@
 
 ## 👋 About me
 
-I'm **JustPixels** ([@JustyPixels](https://github.com/JustyPixels)) — a developer from **Brazil** who likes turning ideas into real, working software.
+I'm **JustPixels** ([@JustyPixels](https://github.com/JustyPixels)) — a developer from **Brazil** who turns ideas into real, working software (and occasionally into 3 a.m. bug hunts).
 
-Most of what I build is **self-hosted and offline-first**: apps that keep working without the cloud, run on your own machine and keep your data yours.
+Most of what I build is **self-hosted and offline-first**: apps that keep working without the cloud, run on your own machine and keep your data yours. I build the tools I wish existed, use them until they break, and then fix them.
 
 - 💬 **Communication** — a self-hosted voice/video/screen-share client and its Rust backend
 - 🎨 **Creative tools** — a 2D puppet animation studio, a retro music hub and a gallery/archiver
 - 🧰 **Utilities** — mic noise suppression, chat archiving and more
+
+I speak fluent Rust, TypeScript and "it worked on my machine".
+
+## 🤖 AI transparency
+
+**Yes, I use a LOT of AI.** You deserve to know what you're actually downloading, so here it is, no fine print:
+
+- 🧑‍🤝‍🧑 **How I work:** most of my code is written as a duo — me + an AI assistant. It types fast; I bring the taste, the architecture and the bug reports.
+- 🐛 **Bugs:** 100% human-supervised. The AI suggests, I ship, break, debug and fix.
+- 📖 **Verify it yourself:** everything I publish is public on GitHub. Don't take my word (or the AI's) for it: read the code.
+- 🏆 **Credit where it's due:** the AI gets no credit, no blame and definitely no share of the Ko-fi.
+
+If AI-assisted software isn't your thing, that's fair. But now you know before you `git clone`.
 
 ## 🛠️ Tech I work with
 
@@ -43,6 +56,8 @@ Most of what I build is **self-hosted and offline-first**: apps that keep workin
 </div>
 
 ## 🚀 Projects
+
+*Nine projects, zero regrets. Every button opens the repo — judge the code freely.*
 
 ### 💬 Communication
 
@@ -76,11 +91,11 @@ Multi-booru discovery, an offline gallery and portable personal archives for **W
 
 <a href="https://github.com/JustyPixels/NoMoreBacknoise"><img src="https://img.shields.io/badge/NoMoreBacknoise-Mic%20noise%20suppression-3B82F6?style=for-the-badge&logo=dotnet&logoColor=white" alt="NoMoreBacknoise" /></a>
 
-Offline, configurable Windows microphone noise suppression using **RNNoise and DeepFilterNet**. C#, MIT licensed.
+Offline, configurable Windows microphone noise suppression using **RNNoise and DeepFilterNet**. C#, MIT licensed. Your coworkers on calls will thank you.
 
 <a href="https://github.com/JustyPixels/LumoArchiver"><img src="https://img.shields.io/badge/LumoArchiver-Archive%20Lumo%20chats-EA580C?style=for-the-badge&logo=firefox&logoColor=white" alt="LumoArchiver" /></a>
 
-Browser extension for Firefox and Chrome based browsers that archives Lumo chats on the free tier.
+Browser extension for Firefox and Chrome based browsers that archives Lumo chats on the free tier. Because your chats shouldn't vanish when the tab does.
 
 <a href="https://github.com/JustyPixels/BBTK-TheAudition"><img src="https://img.shields.io/badge/BBTK--TheAudition-Beat%20Banger%20toolkit-D946EF?style=for-the-badge&logo=html5&logoColor=white" alt="BBTK-TheAudition" /></a>
 
@@ -96,7 +111,7 @@ My GitHub Pages corner of the internet: home of **Fio Motion** and its crawler d
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JustyPixels&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=JustyPixels&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" height="170" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JustyPixels&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" height="170" />
 
 <img src="https://streak-stats.demolab.com/?user=JustyPixels&theme=tokyonight&hide_border=true" alt="GitHub streak" />
@@ -105,7 +120,7 @@ My GitHub Pages corner of the internet: home of **Fio Motion** and its crawler d
 
 ## ☕ Support my work
 
-Everything I build is free and open source. If one of my projects helped you, you can buy me a coffee:
+Everything I build is free and public on GitHub. If one of my projects helped you, you can buy me a coffee (the human drinks it, the AI doesn't):
 
 <div align="center">
 
@@ -119,6 +134,6 @@ Everything I build is free and open source. If one of my projects helped you, yo
 
 <img src="https://komarev.com/ghpvc/?username=JustyPixels&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
 
-<sub>Made with ❤️ in Brazil 🇧🇷</sub>
+<sub>Made with ❤️, ☕ and a suspicious amount of 🤖 in Brazil 🇧🇷</sub>
 
 </div>
